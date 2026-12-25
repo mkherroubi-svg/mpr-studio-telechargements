@@ -9,4 +9,4 @@ Les fichiers d'installation se trouvent dans la page [Releases](https://github.c
 | Windows 10 / 11 (64 bits) | `MPR_Studio_…_Windows_Installation.exe` |
 | macOS 12 ou plus récent | `MPR_Studio_…_macOS.zip` |
 
-L'utilisation au-delà de 14 jours nécessite une clé de licence.
+Une clé d'essai ou une licence est nécessaire pour toute nouvelle installation : [demander une clé](https://doctorapps-one.vercel.app/mpr#demande).
